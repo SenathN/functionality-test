@@ -42,7 +42,7 @@
             <td>High-time-2</td>
         </tr>
         <tr>
-            <td>5</td>
+            <td>6</td>
             <td>no-time</td>
         </tr>
     </table>
