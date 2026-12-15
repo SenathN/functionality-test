@@ -41,6 +41,10 @@
             <td>5</td>
             <td>High-time-2</td>
         </tr>
+        <tr>
+            <td>5</td>
+            <td>no-time</td>
+        </tr>
     </table>
 </body>
 </html>
